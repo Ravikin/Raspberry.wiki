@@ -1,24 +1,22 @@
-Using PWM in RPi.GPIO
-
 To create a PWM instance:
 
-p = GPIO.PWM(channel, frequency)
+`p = GPIO.PWM(channel, frequency)`
 
 To start PWM:
 
-p.start(dc)   # where dc is the duty cycle (0.0 <= dc <= 100.0)
+`p.start(dc)   # where dc is the duty cycle (0.0 <= dc <= 100.0)`
 
 To change the frequency:
 
-p.ChangeFrequency(freq)   # where freq is the new frequency in Hz
+`p.ChangeFrequency(freq)   # where freq is the new frequency in Hz`
 
 To change the duty cycle:
 
-p.ChangeDutyCycle(dc)  # where 0.0 <= dc <= 100.0
+`p.ChangeDutyCycle(dc)  # where 0.0 <= dc <= 100.0`
 
 To stop PWM:
 
-p.stop()
+`p.stop()`
 
 Note that PWM will also stop if the instance variable 'p' goes out of scope.
 
@@ -55,3 +53,4 @@ except KeyboardInterrupt:
     pass
 p.stop()
 GPIO.cleanup()
+
