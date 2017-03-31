@@ -54,3 +54,4 @@ except KeyboardInterrupt:
 p.stop()
 GPIO.cleanup()
 
+[SOURCE](https://sourceforge.net/p/raspberry-gpio-python/wiki/PWM/)
